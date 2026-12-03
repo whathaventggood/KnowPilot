@@ -1,0 +1,55 @@
+# Python environments and build output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+
+# Tests and tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+/secrets/
+
+# IDE and OS metadata
+.idea/
+.vscode/
+.DS_Store
+__MACOSX/
+
+# Local runtime output
+*.log
+*.sqlite
+*.sqlite3
+*.db
+/logs/
+/data/
+/pgdata/
+
+# Private development, Codex teaching and practice materials
+/AGENTS.md
+/PROGRESS.md
+/PLAN.md
+/EVIDENCE_LOG.md
+/.codex/
+/practice/
+/exercises/
+/study_export/
+/docs/INTERVIEW_MAP.md
+/docs/INTERVIEW_QUESTIONS.md
+/docs/evidence/
+/docs/history/
